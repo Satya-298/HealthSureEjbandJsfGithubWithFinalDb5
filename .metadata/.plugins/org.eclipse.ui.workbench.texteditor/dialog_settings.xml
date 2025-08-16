@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="hasShownOverlayPopupBefore" value="true"/>
+	<section name="java.lang.Class">
+		<item key="replaceBarOpen" value="false"/>
+		<list key="findhistory">
+			<item value="global"/>
+			<item value="globalonly"/>
+			<item value="deactivateSuccess"/>
+			<item value="cancelAppointmentsForAvailability"/>
+			<item value="futureAvailableDates"/>
+			<item value="hasOtherAvailabilitiesOnDate"/>
+			<item value="delete"/>
+			<item value="availabilityDao"/>
+			<item value="getAvailabilityId"/>
+			<item value="weekdays"/>
+			<item value="true"/>
+			<item value="error check"/>
+			<item value="password"/>
+			<item value="backbut"/>
+			<item value="resetfor"/>
+		</list>
+	</section>
+</section>

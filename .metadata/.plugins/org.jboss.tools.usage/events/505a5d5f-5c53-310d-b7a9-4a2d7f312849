@@ -1,0 +1,11 @@
+#Sat Aug 16 10:06:49 IST 2025
+a=finishWizard
+c=0
+cl=org.eclipse.jst.ejb.ui.internal.wizard.AddSessionBeanWizard
+cmp=usage
+ct=jbt
+d=1755319009672
+l=Wizard class name
+s=1
+v=2.3.100
+vl=How many times the 'Finish' button pressed during the day
